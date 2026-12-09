@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #222;
+}
+
+.header {
+  background-color: #1e4f8f;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.conteudo {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+.lista {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 15px 15px 15px 35px;
+}
+
+.footer {
+  background-color: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
