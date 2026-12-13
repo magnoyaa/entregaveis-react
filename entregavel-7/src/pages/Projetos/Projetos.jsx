@@ -11,7 +11,12 @@ function Projetos() {
 
       {projetos.map((projeto) => (
         <Card key={projeto.id} titulo={projeto.titulo}>
-          <p className="text-sm text-gray-500 dark:text-gray-400">{projeto.periodo}</p>
+          {projeto.imagem && (
+            <img src={projeto.imagem} alt={`Capa do jogo ${projeto.titulo}`} className="w-full rounded" />
+          )}
+          {projeto.periodo && (
+            <p className="text-sm text-gray-500 dark:text-gray-400">{projeto.periodo}</p>
+          )}
           <p className="text-gray-600 dark:text-gray-300">{projeto.descricao}</p>
           <div className="flex gap-2">
             {projeto.tags.map((tag) => (

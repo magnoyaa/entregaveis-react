@@ -1,3 +1,5 @@
+import incolor from './assets/incolor.png'
+
 export const projetos = [
   {
     id: 1,
@@ -14,5 +16,12 @@ export const projetos = [
     descricao:
       'Participação no desenvolvimento do Adequa, uma plataforma voltada à centralização e organização de dados pessoais para apoiar a empresa na adequação à LGPD (Lei Geral de Proteção de Dados). Atuação no design de interface utilizando Figma e na construção da lógica do sistema em Python, contribuindo para a estruturação de fluxos de coleta, tratamento e centralização de informações sensíveis dentro dos princípios da lei.',
     tags: ['Python', 'Figma'],
+  },
+  {
+    id: 3,
+    titulo: 'Incolor',
+    descricao: 'Jogo que eu fiz. Atuei na música e na ideia de game design.',
+    tags: ['Game design', 'Música'],
+    imagem: incolor,
   },
 ]

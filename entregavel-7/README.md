@@ -1,6 +1,6 @@
 # Portfólio - entrega parcial
 
-Esse é o começo do meu portfólio, feito com React, Tailwind e React Router. Por enquanto tem as páginas Home, Sobre e Projetos, um Header com o menu e o botão de trocar de tema, e um Footer com meu contato. O tema claro e escuro funciona em todo o app com Context API e a escolha fica salva no `localStorage`. A página de Projetos mostra dois projetos meus e também busca meus repositórios públicos do GitHub pela API.
+Esse é o começo do meu portfólio, feito com React, Tailwind e React Router. Por enquanto tem as páginas Home, Sobre e Projetos, um Header com o menu e o botão de trocar de tema, e um Footer com meu contato. O tema claro e escuro funciona em todo o app com Context API e a escolha fica salva no `localStorage`. A página de Projetos mostra alguns projetos meus e também busca meus repositórios públicos do GitHub pela API.
 
 Dentro de `src` as pastas são `components` (Header, Footer, Layout, Button e Card), `pages` (as três páginas), `services` (o `api.js` com a função de fetch), `contexts` (o `ThemeContext`) e `hooks` (o `useRepositorios`). É uma versão parcial do projeto final.
 
