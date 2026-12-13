@@ -1,4 +1,4 @@
-import incolor from './assets/incolor.png'
+import incolor from './assets/incolor.jpg'
 
 export const projetos = [
   {
