@@ -1,17 +1,28 @@
 import Card from '../../components/Card/Card'
+import Tag from '../../components/Tag/Tag'
 
 function Sobre() {
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-6">
       <Card titulo="Sobre mim">
         <p className="text-gray-600 dark:text-gray-300">
-          Quero focar na carreira de analista de dados. Gosto de desenvolver jogos, de fazer música e da parte criativa.
+          Sou estudante de Análise e Desenvolvimento de Sistemas e quero focar na carreira de analista de dados.
         </p>
       </Card>
       <Card titulo="O que eu sei">
-        <p className="text-gray-600 dark:text-gray-300">
-          Sei HTML e CSS e estou aprendendo Python. Também sei fazer música.
-        </p>
+        <div className="flex flex-wrap gap-2">
+          <Tag>HTML</Tag>
+          <Tag>CSS</Tag>
+          <Tag>Música</Tag>
+          <Tag variant="azul">Aprendendo Python</Tag>
+        </div>
+      </Card>
+      <Card titulo="Do que eu gosto">
+        <div className="flex flex-wrap gap-2">
+          <Tag>Desenvolver jogos</Tag>
+          <Tag>Música</Tag>
+          <Tag>A parte criativa</Tag>
+        </div>
       </Card>
     </div>
   )

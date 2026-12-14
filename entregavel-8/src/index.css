@@ -1,3 +1,14 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+body {
+  background-color: #ede9fe;
+  background-image: radial-gradient(#c4b5fd 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+
+.dark body {
+  background-color: #0f172a;
+  background-image: radial-gradient(#312e81 1.5px, transparent 1.5px);
+}

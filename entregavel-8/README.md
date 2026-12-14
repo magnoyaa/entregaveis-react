@@ -28,7 +28,7 @@ Precisa ter o Node.js instalado. Dentro da pasta do projeto, rode `npm install` 
 
 ## Organização das pastas
 
-Dentro de `src` ficam as pastas `components` (Header, Footer, Layout, Button e Card), `pages` (Home, Sobre e Projetos), `services` (o `api.js` com a função que busca os repositórios), `contexts` (o tema claro e escuro) e `hooks` (o `useRepositorios`). Em `public` tem o arquivo `_redirects`, e na raiz tem o `vercel.json`, que fazem os links diretos, tipo `/projetos`, funcionarem depois do deploy em vez de dar erro 404.
+Dentro de `src` ficam as pastas `components` (Header, Footer, Layout, Button, Card e Tag), `pages` (Home, Sobre e Projetos), `services` (o `api.js` com a função que busca os repositórios), `contexts` (o tema claro e escuro) e `hooks` (o `useRepositorios`). Em `public` tem o arquivo `_redirects`, e na raiz tem o `vercel.json`, que fazem os links diretos, tipo `/projetos`, funcionarem depois do deploy em vez de dar erro 404.
 
 ## Reflexão
 

@@ -1,4 +1,5 @@
 import Card from '../../components/Card/Card'
+import Tag from '../../components/Tag/Tag'
 import useRepositorios from '../../hooks/useRepositorios'
 import { projetos } from '../../dados'
 
@@ -6,7 +7,7 @@ function Projetos() {
   const { repositorios, carregando, erro } = useRepositorios('magnoyaa')
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-6">
       <h1 className="font-game text-lg text-violet-700 dark:text-yellow-300">Projetos</h1>
 
       {projetos.map((projeto) => (
@@ -18,14 +19,9 @@ function Projetos() {
             <p className="text-sm text-gray-500 dark:text-gray-400">{projeto.periodo}</p>
           )}
           <p className="text-gray-600 dark:text-gray-300">{projeto.descricao}</p>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
             {projeto.tags.map((tag) => (
-              <span
-                key={tag}
-                className="px-2 py-1 rounded bg-yellow-300 text-black border-2 border-black text-xs font-bold"
-              >
-                {tag}
-              </span>
+              <Tag key={tag}>{tag}</Tag>
             ))}
           </div>
         </Card>
@@ -42,21 +38,21 @@ function Projetos() {
       )}
 
       {!carregando && !erro && (
-        <ul className="flex flex-col gap-2">
+        <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           {repositorios.map((repo) => (
             <li
               key={repo.id}
-              className="bg-white dark:bg-slate-800 border-2 border-black dark:border-violet-400 rounded p-3 flex items-center justify-between"
+              className="bg-white dark:bg-slate-800 border-2 border-black dark:border-violet-400 rounded p-3 flex items-center justify-between gap-2 transition-transform hover:-translate-y-1"
             >
               <a
                 href={repo.html_url}
                 target="_blank"
                 rel="noreferrer"
-                className="text-violet-700 dark:text-cyan-300 font-bold hover:underline"
+                className="text-violet-700 dark:text-cyan-300 font-bold hover:underline break-all"
               >
                 {repo.name}
               </a>
-              <span className="text-sm text-gray-500 dark:text-gray-400">{repo.language}</span>
+              {repo.language && <Tag variant="azul">{repo.language}</Tag>}
             </li>
           ))}
         </ul>

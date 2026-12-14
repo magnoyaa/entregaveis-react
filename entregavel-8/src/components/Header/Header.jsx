@@ -17,7 +17,10 @@ function Header() {
   return (
     <header className="sticky top-0 z-10 bg-violet-600 dark:bg-violet-950 border-b-4 border-black">
       <div className="max-w-3xl mx-auto px-4 py-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <span className="font-game text-sm text-yellow-300">Antonio Magno</span>
+        <span className="flex items-center gap-2 font-game text-sm text-yellow-300">
+          <span className="w-4 h-4 bg-pink-500 border-2 border-black"></span>
+          Antonio Magno
+        </span>
         <nav className="flex flex-wrap items-center gap-2">
           <NavLink to="/" end className={classe}>
             Home
